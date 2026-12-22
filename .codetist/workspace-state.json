@@ -1,0 +1,60 @@
+{
+  "openFilePaths": [
+    "/sway/config",
+    "/test/widget_test.dart",
+    "/test/desktop_application_test.dart",
+    "/README.md",
+    "/waypanel.iml",
+    "/lib/src/error_isolation.dart",
+    "/assets/wallpapers/default-mountain-night.jpg",
+    "/__codetist-agent-browser-preview__",
+    "/.dart_tool/package_config.json",
+    "/.codetist/workspace-state.json",
+    "/.codetist-settings.json",
+    "/lib/src/panel_preview.dart",
+    "/lib/src/appsmenu.dart",
+    "/lib/src/battery_menu.dart",
+    "/lib/src/quick_settings_menu.dart"
+  ],
+  "activeFilePath": "/lib/src/quick_settings_menu.dart",
+  "extensionTabs": {
+    "codetist-api-workbench": {
+      "id": "codetist-api-workbench",
+      "name": "codetist-api-workbench",
+      "displayName": "API Workbench",
+      "version": "1.0.0",
+      "debuggerContributions": []
+    },
+    "github.codetist-debugger": {
+      "id": "github.codetist-debugger",
+      "name": "codetist-debugger",
+      "namespace": "Codetist-Swavoti-extensions-util",
+      "displayName": "Codetist Debugger",
+      "description": "Codetist Debugger for Codetist.",
+      "version": "0.1.0",
+      "downloadCount": 1,
+      "installs": 1,
+      "averageRating": 5,
+      "reviewCount": 0,
+      "previewImageUrl": null,
+      "contributorName": "swavoti",
+      "publisher": "swavoti",
+      "publisherDisplayName": "Swavoti",
+      "isVerified": true,
+      "iconUrl": "https://codetist.swavoti.co.za/api/extension?from=codetist&action=icon&name=codetist-debugger",
+      "vsixUrl": "https://codetist.swavoti.co.za/api/extension?from=codetist&action=download&name=codetist-debugger",
+      "publishedDate": "2026-10-27T07:11:41.541Z",
+      "updatedAt": "2026-10-27T07:11:41.541Z",
+      "tags": [
+        "debugger"
+      ],
+      "categories": [
+        "Debuggers"
+      ],
+      "isCustomGithub": true,
+      "defaultBranch": "main",
+      "extensionType": "debugger"
+    }
+  },
+  "updatedAt": 1793666273840
+}

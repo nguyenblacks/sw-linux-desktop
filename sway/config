@@ -1,0 +1,75 @@
+# ==============================================================================
+# Waypanel Floating Desktop Sway Configuration (Non-Tiling Stacking Compositor)
+# ==============================================================================
+
+# Modifier key: Super / Windows key
+set $mod Mod4
+
+# Default terminal and browser
+set $term x-terminal-emulator
+
+# ------------------------------------------------------------------------------
+# 1. Input Devices: Touchpad tap-to-click, natural scroll, and mouse
+# ------------------------------------------------------------------------------
+input "type:touchpad" {
+    dwt enabled
+    tap enabled
+    natural_scroll enabled
+    middle_emulation enabled
+    pointer_accel 0.2
+    tap_button_map lrm
+}
+
+input "type:pointer" {
+    accel_profile "flat"
+    pointer_accel 0.0
+}
+
+# ------------------------------------------------------------------------------
+# 2. Window Management: Pure Floating Mode (No Tiling)
+# ------------------------------------------------------------------------------
+# Force all windows (Wayland and X11) to open as floating, moveable windows
+for_window [app_id=".*"] floating enable
+for_window [class=".*"] floating enable
+
+# Floating window dragging with mouse:
+# Hold Super ($mod) and left-click drag to move any window; right-click to resize
+floating_modifier $mod normal
+
+# Window borders and appearance
+default_border normal 2
+default_floating_border normal 2
+titlebar_padding 4
+titlebar_border_thickness 1
+
+# ------------------------------------------------------------------------------
+# 3. Waypanel Integration (Docked Bottom Desktop Panel)
+# ------------------------------------------------------------------------------
+for_window [app_id="waypanel"] {
+    floating enable
+    sticky enable
+    border none
+}
+
+# Autostart Waypanel
+exec /home/ngudoliswoga/sw-linux-desktop/build/linux/x64/release/bundle/waypanel
+
+# ------------------------------------------------------------------------------
+# 4. Standard Desktop Keybindings
+# ------------------------------------------------------------------------------
+# Launch terminal: Super + Enter
+bindsym $mod+Return exec $term
+
+# Close window: Super + Q or Alt + F4
+bindsym $mod+q kill
+bindsym Mod1+F4 kill
+
+# Drag/resize toggle: Super + Space
+bindsym $mod+space floating toggle
+
+# Reload compositor configuration: Super + Shift + C
+bindsym $mod+Shift+c reload
+
+# Exit compositor: Super + Shift + E
+bindsym $mod+Shift+e exec swaynag -t warning -m 'Exit Sway?' -B 'Yes, exit sway' 'swaymsg exit'
+
