@@ -95,7 +95,7 @@ class BatteryStatus {
   }
 
   static Future<bool> _checkAcPlugged(Directory supplies) async {
-    try {
+    try { 
       final acFile = File('${supplies.path}/AC/online');
       if (await acFile.exists()) {
         final val = (await acFile.readAsString()).trim();

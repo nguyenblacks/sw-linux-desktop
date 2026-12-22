@@ -1,60 +1,159 @@
 {
   "openFilePaths": [
-    "/sway/config",
-    "/test/widget_test.dart",
-    "/test/desktop_application_test.dart",
-    "/README.md",
-    "/waypanel.iml",
-    "/lib/src/error_isolation.dart",
+    "/.idea/workspace.xml",
     "/assets/wallpapers/default-mountain-night.jpg",
-    "/__codetist-agent-browser-preview__",
-    "/.dart_tool/package_config.json",
-    "/.codetist/workspace-state.json",
-    "/.codetist-settings.json",
-    "/lib/src/panel_preview.dart",
-    "/lib/src/appsmenu.dart",
-    "/lib/src/battery_menu.dart",
-    "/lib/src/quick_settings_menu.dart"
+    "/.dart_tool/package_graph.json",
+    "/codetist.md",
+    "/__codetist-git-commit__/Uncommitted"
   ],
-  "activeFilePath": "/lib/src/quick_settings_menu.dart",
+  "activeFilePath": "/assets/wallpapers/default-mountain-night.jpg",
+  "editorLayout": {
+    "version": 1,
+    "root": {
+      "type": "leaf",
+      "id": "leaf-1",
+      "groupId": "group-1"
+    },
+    "groups": {
+      "group-1": {
+        "id": "group-1",
+        "tabs": [
+          "/.idea/workspace.xml",
+          "/assets/wallpapers/default-mountain-night.jpg",
+          "/.dart_tool/package_graph.json",
+          "/codetist.md",
+          "/__codetist-git-commit__/Uncommitted"
+        ],
+        "activeTab": "/assets/wallpapers/default-mountain-night.jpg"
+      }
+    },
+    "activeGroupId": "group-1",
+    "maximizedGroupId": null
+  },
   "extensionTabs": {
-    "codetist-api-workbench": {
-      "id": "codetist-api-workbench",
-      "name": "codetist-api-workbench",
-      "displayName": "API Workbench",
+    "codetist-botlistchat-16-files": {
+      "id": "codetist-botlistchat-16-files",
+      "name": "codetist-botlistchat-16-files",
+      "displayName": "Python",
       "version": "1.0.0",
+      "iconUrl": "/api/extension/serve?action=icon&projectPath=%2Fhome%2Fngudoliswoga%2Fsw-linux-desktop&extName=codetist-botlistchat-16-files",
+      "debuggerContributions": [
+        {
+          "type": "python",
+          "label": "Python (debugpy)",
+          "languages": [
+            "python"
+          ],
+          "adapter": {
+            "command": "python3",
+            "args": [
+              "-m",
+              "debugpy.adapter"
+            ]
+          }
+        }
+      ]
+    },
+    "codetist-cloudflare-security-audit-skills": {
+      "id": "codetist-cloudflare-security-audit-skills",
+      "name": "codetist-cloudflare-security-audit-skills",
+      "displayName": "Cloudflare Security Audit",
+      "version": "1.0.0",
+      "iconUrl": "/api/extension/serve?action=icon&projectPath=%2Fhome%2Fngudoliswoga%2Fsw-linux-desktop&extName=codetist-cloudflare-security-audit-skills",
       "debuggerContributions": []
     },
-    "github.codetist-debugger": {
-      "id": "github.codetist-debugger",
-      "name": "codetist-debugger",
+    "codetist-vsdark-theme-6-files": {
+      "id": "codetist-vsdark-theme-6-files",
+      "name": "codetist-vsdark-theme-6-files",
+      "displayName": "vsdark",
+      "version": "1.0.0",
+      "iconUrl": "/api/extension/serve?action=icon&projectPath=%2Fhome%2Fngudoliswoga%2Fsw-linux-desktop&extName=codetist-vsdark-theme-6-files",
+      "debuggerContributions": []
+    },
+    "codetist-aurora-night": {
+      "id": "codetist-aurora-night",
+      "name": "codetist-aurora-night",
+      "displayName": "aurora night",
+      "version": "1.0.0",
+      "iconUrl": "/api/extension/serve?action=icon&projectPath=%2Fhome%2Fngudoliswoga%2Fsw-linux-desktop&extName=codetist-aurora-night",
+      "debuggerContributions": []
+    },
+    "codetist-icons-1-files": {
+      "id": "codetist-icons-1-files",
+      "name": "codetist-icons-1-files",
+      "displayName": "neon noir",
+      "version": "1.0.0",
+      "iconUrl": "/api/extension/serve?action=icon&projectPath=%2Fhome%2Fngudoliswoga%2Fsw-linux-desktop&extName=codetist-icons-1-files",
+      "debuggerContributions": []
+    },
+    "codetist-bundled-5-files": {
+      "id": "codetist-bundled-5-files",
+      "name": "codetist-bundled-5-files",
+      "displayName": "Containers",
+      "version": "1.0.0",
+      "iconUrl": "/api/extension/serve?action=icon&projectPath=%2Fhome%2Fngudoliswoga%2Fsw-linux-desktop&extName=codetist-bundled-5-files",
+      "debuggerContributions": []
+    },
+    "github.codetist-midnight-ember": {
+      "id": "github.codetist-midnight-ember",
+      "name": "codetist-midnight-ember",
       "namespace": "Codetist-Swavoti-extensions-util",
-      "displayName": "Codetist Debugger",
-      "description": "Codetist Debugger for Codetist.",
+      "displayName": "codetist-midnight-ember",
+      "description": "a warm low-light dark theme built on charcoal greys with ember orange and amber accents that keep long coding sessions comfortable.",
       "version": "0.1.0",
-      "downloadCount": 1,
-      "installs": 1,
+      "downloadCount": 0,
+      "installs": 0,
       "averageRating": 5,
       "reviewCount": 0,
       "previewImageUrl": null,
       "contributorName": "swavoti",
       "publisher": "swavoti",
-      "publisherDisplayName": "Swavoti",
+      "publisherDisplayName": "swavoti",
       "isVerified": true,
-      "iconUrl": "https://codetist.swavoti.co.za/api/extension?from=codetist&action=icon&name=codetist-debugger",
-      "vsixUrl": "https://codetist.swavoti.co.za/api/extension?from=codetist&action=download&name=codetist-debugger",
-      "publishedDate": "2026-10-27T07:11:41.541Z",
-      "updatedAt": "2026-10-27T07:11:41.541Z",
+      "iconUrl": "https://codetist.swavoti.co.za/api/extension?from=codetist&action=icon&name=codetist-midnight-ember",
+      "vsixUrl": "https://codetist.swavoti.co.za/api/extension?from=codetist&action=download&name=codetist-midnight-ember",
+      "publishedDate": "2026-11-23T14:12:22Z",
+      "updatedAt": "2026-11-23T14:12:22Z",
       "tags": [
-        "debugger"
+        "plugin"
       ],
       "categories": [
-        "Debuggers"
+        "Plugins"
       ],
       "isCustomGithub": true,
       "defaultBranch": "main",
-      "extensionType": "debugger"
+      "extensionType": "plugin"
+    },
+    "github.codetist-aurora-night": {
+      "id": "github.codetist-aurora-night",
+      "name": "codetist-aurora-night",
+      "namespace": "Codetist-Swavoti-extensions-util",
+      "displayName": "codetist-aurora-night",
+      "description": "A deep arctic dark theme with teal and aurora-inspired accents that bathes your workspace in the cold glow of the northern lights.",
+      "version": "0.1.0",
+      "downloadCount": 0,
+      "installs": 0,
+      "averageRating": 5,
+      "reviewCount": 0,
+      "previewImageUrl": null,
+      "contributorName": "swavoti",
+      "publisher": "swavoti",
+      "publisherDisplayName": "swavoti",
+      "isVerified": true,
+      "iconUrl": "https://codetist.swavoti.co.za/api/extension?from=codetist&action=icon&name=codetist-aurora-night",
+      "vsixUrl": "https://codetist.swavoti.co.za/api/extension?from=codetist&action=download&name=codetist-aurora-night",
+      "publishedDate": "2026-11-23T13:09:07Z",
+      "updatedAt": "2026-11-23T13:09:07Z",
+      "tags": [
+        "plugin"
+      ],
+      "categories": [
+        "Plugins"
+      ],
+      "isCustomGithub": true,
+      "defaultBranch": "main",
+      "extensionType": "plugin"
     }
   },
-  "updatedAt": 1793666273840
+  "updatedAt": 1797162674059
 }

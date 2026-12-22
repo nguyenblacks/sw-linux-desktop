@@ -247,7 +247,7 @@ class _PanelPreviewState extends State<PanelPreview> {
                 Align(
                   alignment: Alignment.bottomCenter,
                   child: Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 16),
+                    padding: EdgeInsets.zero,
                     child: _buildPanel(context),
                   ),
                 ),
@@ -269,17 +269,17 @@ class _PanelPreviewState extends State<PanelPreview> {
       onAcceptWithDetails: (details) => _pinToPanel(details.data),
       builder: (context, candidateData, rejectedData) {
         final isHoveringDrop = candidateData.isNotEmpty;
-        return IntrinsicWidth(
+        return SizedBox(
+          width: double.infinity,
           child: Container(
             height: 48,
-            constraints: const BoxConstraints(minWidth: 440, maxWidth: 740),
             decoration: BoxDecoration(
               borderRadius: borderRadius,
               boxShadow: [
                 BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.30),
-                  blurRadius: 18,
-                  offset: const Offset(0, -4),
+                  color: Colors.black.withValues(alpha: 0.35),
+                  blurRadius: 32,
+                  offset: const Offset(0, -8),
                 ),
               ],
             ),
@@ -291,23 +291,24 @@ class _PanelPreviewState extends State<PanelPreview> {
                   sigmaY: 16,
                   tileMode: TileMode.clamp,
                 ),
-                child: BackdropFilter(
-                  filter: ImageFilter.blur(
-                    sigmaX: 28,
-                    sigmaY: 28,
-                    tileMode: TileMode.clamp,
-                  ),
-                  child: DecoratedBox(
-                    decoration: BoxDecoration(
-                      color: const Color(0xFF1E2028).withValues(alpha: 0.72),
-                      borderRadius: borderRadius,
-                      border: Border.all(
-                        color: isHoveringDrop
-                            ? Colors.lightBlueAccent
-                            : Colors.white.withValues(alpha: 0.08),
-                        width: isHoveringDrop ? 1.5 : 1.0,
-                      ),
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    borderRadius: borderRadius,
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [
+                        Colors.white.withValues(alpha: 0.14),
+                        Colors.white.withValues(alpha: 0.08),
+                      ],
                     ),
+                    border: Border.all(
+                      color: isHoveringDrop
+                          ? Colors.lightBlueAccent
+                          : Colors.white.withValues(alpha: 0.22),
+                      width: isHoveringDrop ? 1.5 : 1.0,
+                    ),
+                  ),
                     child: Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 14),
                       child: Row(
@@ -376,7 +377,6 @@ class _PanelPreviewState extends State<PanelPreview> {
                 ),
               ),
             ),
-          ),
         );
       },
     );
